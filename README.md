@@ -1,7 +1,10 @@
 ## Hi there 👋
+My name is Emanuel Guillermo Cueto Marquez, im 25 years old, in this moment im studying sofware development in riwi. 
+i'm a person with a lot dreams, i want to improve myself any day, my english rigth now its no so good but a goal that i have in the short term is to be able to speak fluenlty.
+
 
 <!--
-**Emanuelx18/Emanuelx18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+HI everyonemy name is Emanuel Guillermo Cueto Marquez**Emanuelx18/Emanuelx18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
